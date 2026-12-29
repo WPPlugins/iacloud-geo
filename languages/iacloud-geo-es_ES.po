@@ -1,0 +1,1076 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: iacloud GEO 0.1.0\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: iacloud-geo\n"
+
+msgid "iacloud GEO"
+msgstr "iacloud GEO"
+
+msgid "Open"
+msgstr "Abrir"
+
+msgid "Score: %d out of 100"
+msgstr "Nota: %d sobre 100"
+
+msgid "Downloading the page as the crawler does…"
+msgstr "Descargando la página como lo hace el robot…"
+
+msgid "Comparing with what a person sees…"
+msgstr "Comparando con lo que ve una persona…"
+
+msgid "Something went wrong. Try again in a moment."
+msgstr "Algo ha fallado. Prueba otra vez en un momento."
+
+msgid "Can the AI get in?"
+msgstr "¿Puede entrar la IA?"
+
+msgid "SEO: Google basics"
+msgstr "SEO: lo básico para Google"
+
+msgid "GEO: easy for AI to understand and quote"
+msgstr "GEO: fácil de entender y citar para la IA"
+
+msgid "A person sees"
+msgstr "Una persona ve"
+
+msgid "The AI reads"
+msgstr "La IA lee"
+
+msgid "words"
+msgstr "palabras"
+
+msgid "%d pieces of text only appear with JavaScript: the AI does not see them"
+msgstr "%d textos solo aparecen con JavaScript: la IA no los ve"
+
+msgid "Tabs, sliders, accordions or effects that load text with JavaScript. Put the important text directly in the page, or use blocks that write it in the HTML."
+msgstr "Pestañas, carruseles, acordeones o efectos que cargan el texto con JavaScript. Pon el texto importante directamente en la página, o usa bloques que lo escriban en el HTML."
+
+msgid "Everything a person reads is also in the HTML: the AI sees it"
+msgstr "Todo lo que lee una persona está también en el HTML: la IA lo ve"
+
+msgid "Text the AI does not see"
+msgstr "Texto que la IA no ve"
+
+msgid "The page could not be opened here to compare it with what a person sees (it may forbid being shown in a frame). The other checks are still valid."
+msgstr "No se ha podido abrir la página aquí para compararla con lo que ve una persona (puede que no permita mostrarse dentro de otra). El resto de comprobaciones sigue siendo válido."
+
+msgid "See the text exactly as the AI reads it"
+msgstr "Ver el texto tal como lo lee la IA"
+
+msgid "Headings the AI reads"
+msgstr "Títulos que lee la IA"
+
+msgid "robots.txt: who may read this page"
+msgstr "robots.txt: quién puede leer esta página"
+
+msgid "Allowed"
+msgstr "Permitido"
+
+msgid "Blocked"
+msgstr "Bloqueado"
+
+msgid "Unknown"
+msgstr "No se sabe"
+
+msgid "Score"
+msgstr "Nota"
+
+msgid "Structured data found"
+msgstr "Datos estructurados encontrados"
+
+msgid "none"
+msgstr "ninguno"
+
+msgid "Question copied. Paste it in the chat (Ctrl+V or ⌘+V)."
+msgstr "Pregunta copiada. Pégala en el chat (Ctrl+V o ⌘+V)."
+
+msgid "Saved"
+msgstr "Guardado"
+
+msgid "Choose image"
+msgstr "Elegir imagen"
+
+msgid "Use this image"
+msgstr "Usar esta imagen"
+
+msgid "s"
+msgstr "s"
+
+msgid "Overview"
+msgstr "Resumen"
+
+msgid "How AI sees you"
+msgstr "Así te ve la IA"
+
+msgid "Ask the AI"
+msgstr "Pregúntale a la IA"
+
+msgid "Business card"
+msgstr "Ficha del negocio"
+
+msgid "AI crawlers"
+msgstr "Robots de IA"
+
+msgid "Visits from AI"
+msgstr "Visitas desde IA"
+
+msgid "Pro"
+msgstr "Pro"
+
+msgid "You are not allowed to do this."
+msgstr "No tienes permiso para hacer esto."
+
+msgid "Save changes"
+msgstr "Guardar cambios"
+
+msgid "Can Google and AI assistants find you? Find out, and see what to fix."
+msgstr "¿Te encuentran Google y las IA? Descúbrelo y mira qué arreglar."
+
+msgid "Free"
+msgstr "Gratis"
+
+msgid "Changes saved."
+msgstr "Cambios guardados."
+
+msgid "iacloud GEO sections"
+msgstr "Secciones de iacloud GEO"
+
+msgid "Your home page, as AI reads it"
+msgstr "Tu portada, tal como la lee la IA"
+
+msgid "Problems: %1$d · improvements: %2$d"
+msgstr "Problemas: %1$d · mejoras: %2$d"
+
+msgid "Checked on %s."
+msgstr "Revisada el %s."
+
+msgid "Not checked yet. It takes 10 seconds."
+msgstr "Aún no se ha revisado. Son 10 segundos."
+
+msgid "Check my home page"
+msgstr "Revisar mi portada"
+
+msgid "Visitors sent by AI (30 days)"
+msgstr "Visitas que te envían las IA (30 días)"
+
+msgid "See details"
+msgstr "Ver detalle"
+
+msgid "Counting is switched off."
+msgstr "El contador está apagado."
+
+msgid "Fill in the card"
+msgstr "Rellenar la ficha"
+
+msgid "Do AI assistants recommend you?"
+msgstr "¿Te recomiendan las IA?"
+
+msgid "Ask ChatGPT, Gemini or Perplexity what your customers would ask, and note if you appear."
+msgstr "Pregunta a ChatGPT, Gemini o Perplexity lo que preguntarían tus clientes y apunta si sales."
+
+msgid "Is the door open?"
+msgstr "¿Tienes la puerta abierta?"
+
+msgid "Search engines may index your site"
+msgstr "Los buscadores pueden indexar tu web"
+
+msgid "Your site asks search engines not to index it"
+msgstr "Tu web pide a los buscadores que no la indexen"
+
+msgid "Settings > Reading."
+msgstr "Ajustes > Lectura."
+
+msgid "You are blocking AI search crawlers: %s"
+msgstr "Estás bloqueando robots de búsqueda de IA: %s"
+
+msgid "AI search crawlers are allowed in"
+msgstr "Los robots de búsqueda de IA pueden entrar"
+
+msgid "Your site has its own robots.txt file: the crawler switches cannot change it"
+msgstr "Tu web tiene su propio archivo robots.txt: los interruptores de robots no pueden cambiarlo"
+
+msgid "The honest truth about GEO"
+msgstr "La verdad sobre el GEO"
+
+msgid "There is no magic trick to appear in AI answers. AI assistants use search engines and read your pages like any crawler: clear text in the HTML, good SEO, a complete business card and open doors to their crawlers. That is exactly what this plugin checks."
+msgstr "No hay ningún truco mágico para salir en las respuestas de las IA. Usan los buscadores y leen tus páginas como cualquier robot: texto claro en el HTML, buen SEO, una ficha del negocio completa y la puerta abierta a sus robots. Eso es justo lo que revisa este plugin."
+
+msgid "See your page the way an AI crawler reads it"
+msgstr "Mira tu página como la lee un robot de IA"
+
+msgid "ChatGPT and Claude crawlers do not run JavaScript: they only read the HTML your server sends. We download the page the same way and compare it with what a person sees."
+msgstr "Los robots de ChatGPT y Claude no ejecutan JavaScript: solo leen el HTML que envía tu servidor. Descargamos la página igual que ellos y la comparamos con lo que ve una persona."
+
+msgid "Page address"
+msgstr "Dirección de la página"
+
+msgid "Home page"
+msgstr "Portada"
+
+msgid "Crawler"
+msgstr "Robot"
+
+msgid "Check"
+msgstr "Comprobar"
+
+msgid "Ask the AI what your customers would ask"
+msgstr "Pregunta a la IA lo que preguntarían tus clientes"
+
+msgid "Click an assistant: it opens in a new tab with the question ready (Gemini and Copilot: the question is copied, paste it). Then note what happened. Answers change from day to day, so check again every month."
+msgstr "Pulsa una IA: se abre en otra pestaña con la pregunta ya escrita (en Gemini y Copilot se copia: pégala). Después apunta qué ha pasado. Las respuestas cambian de un día para otro, así que repítelo cada mes."
+
+msgid "Fill in the business card (name, activity and city) and questions will be suggested, or write your own below."
+msgstr "Rellena la ficha del negocio (nombre, actividad y población) y te propondremos preguntas, o escribe las tuyas abajo."
+
+msgid "Your questions."
+msgstr "Tus preguntas."
+
+msgid "Questions suggested from your business card."
+msgstr "Preguntas propuestas a partir de tu ficha."
+
+msgid "Your own questions"
+msgstr "Tus propias preguntas"
+
+msgid "One per line. Leave it empty to use the suggested ones. Up to %d are shown."
+msgstr "Una por línea. Déjalo vacío para usar las propuestas. Se muestran hasta %d."
+
+msgid "What you do"
+msgstr "A qué te dedicas"
+
+msgid "Business name"
+msgstr "Nombre del negocio"
+
+msgid "Type of business"
+msgstr "Tipo de negocio"
+
+msgid "Your activity in a few words"
+msgstr "Tu actividad en pocas palabras"
+
+msgid "As a customer would say it: \"electrician\", \"DJ for weddings\", \"Italian restaurant\"."
+msgstr "Como lo diría un cliente: «electricista», «DJ para bodas», «restaurante italiano»."
+
+msgid "Description"
+msgstr "Descripción"
+
+msgid "2–3 sentences: what you do, for whom and where."
+msgstr "2–3 frases: qué haces, para quién y dónde."
+
+msgid "Main services"
+msgstr "Servicios principales"
+
+msgid "One per line."
+msgstr "Uno por línea."
+
+msgid "Price range"
+msgstr "Precios"
+
+msgid "Optional. For example \"€€\" or \"From 300 €\"."
+msgstr "Opcional. Por ejemplo «€€» o «Desde 300 €»."
+
+msgid "Where and how to contact you"
+msgstr "Dónde estás y cómo contactarte"
+
+msgid "Phone"
+msgstr "Teléfono"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "Optional. With country code, for example +34 600 000 000."
+msgstr "Opcional. Con prefijo del país, por ejemplo +34 600 000 000."
+
+msgid "Email"
+msgstr "Correo"
+
+msgid "Street and number"
+msgstr "Calle y número"
+
+msgid "Leave it empty if customers do not come to you."
+msgstr "Déjalo vacío si los clientes no van a tu local."
+
+msgid "Postcode"
+msgstr "Código postal"
+
+msgid "Town or city"
+msgstr "Población"
+
+msgid "Province or region"
+msgstr "Provincia o comunidad"
+
+msgid "Country (2 letters)"
+msgstr "País (2 letras)"
+
+msgid "Area you serve"
+msgstr "Zona en la que trabajas"
+
+msgid "Towns or areas, separated by commas."
+msgstr "Poblaciones o comarcas, separadas por comas."
+
+msgid "Latitude"
+msgstr "Latitud"
+
+msgid "Optional (Google Maps: right click on your location)."
+msgstr "Opcional (en Google Maps: clic derecho sobre tu ubicación)."
+
+msgid "Longitude"
+msgstr "Longitud"
+
+msgid "Opening hours"
+msgstr "Horario"
+
+msgid "For example \"09:00-14:00, 17:00-20:00\", \"24h\", or empty if closed."
+msgstr "Por ejemplo «09:00-14:00, 17:00-20:00», «24h», o vacío si está cerrado."
+
+msgid "Image and profiles"
+msgstr "Imagen y perfiles"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Photo of the business"
+msgstr "Foto del negocio"
+
+msgid "Your profiles elsewhere"
+msgstr "Tus perfiles en otros sitios"
+
+msgid "One address per line: Google Business Profile, Facebook, Instagram, LinkedIn… They help AI confirm who you are."
+msgstr "Una dirección por línea: ficha de Google, Facebook, Instagram, LinkedIn… Ayudan a la IA a confirmar quién eres."
+
+msgid "Publishing"
+msgstr "Publicación"
+
+msgid "Add the business card to the home page (structured data)"
+msgstr "Poner la ficha del negocio en la portada (datos estructurados)"
+
+msgid "%s is active: the card is added to its own structured data, so nothing is repeated."
+msgstr "%s está activo: la ficha se añade a sus propios datos estructurados, así no se repite nada."
+
+msgid "To show the same data as text (recommended, AI reads it better), add this shortcode to your footer or contact page:"
+msgstr "Para mostrar los mismos datos como texto (recomendable: la IA lo lee mejor), pon este código corto en el pie o en la página de contacto:"
+
+msgid "See the structured data"
+msgstr "Ver los datos estructurados"
+
+msgid "The card is published when it has at least the name and a phone, email or town."
+msgstr "La ficha se publica cuando tiene al menos el nombre y un teléfono, correo o población."
+
+msgid "Let in the crawlers that bring you customers"
+msgstr "Deja entrar a los robots que te traen clientes"
+
+msgid "Search crawlers read your pages to show them in AI answers: if you block them, AI cannot recommend you. Training crawlers only copy text to train models; blocking them does not affect your visibility."
+msgstr "Los robots de búsqueda leen tus páginas para mostrarlas en las respuestas de las IA: si los bloqueas, la IA no te puede recomendar. Los de entrenamiento solo copian texto para entrenar modelos; bloquearlos no afecta a tu visibilidad."
+
+msgid "Your site asks search engines not to index it (Settings > Reading). WordPress adds \"noindex\" to every page, so Google and AI search engines leave it out of their results, even if their crawlers can read it."
+msgstr "Tu web pide a los buscadores que no la indexen (Ajustes > Lectura). WordPress pone «noindex» en todas las páginas, así que Google y los buscadores de IA la dejan fuera de sus resultados aunque sus robots puedan leerla."
+
+msgid "Your site has its own robots.txt file, so WordPress cannot change it. Add these lines to that file by hand (or ask whoever manages your hosting):"
+msgstr "Tu web tiene su propio archivo robots.txt y WordPress no puede cambiarlo. Añade estas líneas a mano a ese archivo (o pídeselo a quien lleve tu hosting):"
+
+msgid "Nothing to add: no crawler is blocked."
+msgstr "Nada que añadir: no hay ningún robot bloqueado."
+
+msgid "Let them all in"
+msgstr "Dejar entrar a todos"
+
+msgid "Only those that bring customers (block training)"
+msgstr "Solo los que traen clientes (cerrar a los de entrenamiento)"
+
+msgid "What it does"
+msgstr "Qué hace"
+
+msgid "Access"
+msgstr "Acceso"
+
+msgid "Allow"
+msgstr "Dejar entrar"
+
+msgid "Block"
+msgstr "Bloquear"
+
+msgid "Googlebot and Bingbot are not listed: blocking them would remove you from Google and Bing (and from ChatGPT, which uses Bing)."
+msgstr "Googlebot y Bingbot no salen en la lista: bloquearlos te quitaría de Google y de Bing (y de ChatGPT, que usa Bing)."
+
+msgid "See your robots.txt"
+msgstr "Ver tu robots.txt"
+
+msgid "robots.txt is a request that honest crawlers respect, not a lock. A firewall or security plugin can also block crawlers: \"How AI sees you\" detects it."
+msgstr "El robots.txt es una petición que respetan los robots honrados, no un candado. Un cortafuegos o un plugin de seguridad también pueden bloquear robots: «Así te ve la IA» lo detecta."
+
+msgid "Last 30 days, by assistant"
+msgstr "Últimos 30 días, por IA"
+
+msgid "No visitors from AI assistants yet. It is normal at the start: they appear when ChatGPT, Perplexity or Gemini show a link to your website and someone clicks it."
+msgstr "Aún no han llegado visitas desde las IA. Es normal al principio: aparecen cuando ChatGPT, Perplexity o Gemini muestran un enlace a tu web y alguien lo pulsa."
+
+msgid "Pages they arrive at (30 days)"
+msgstr "Páginas a las que llegan (30 días)"
+
+msgid "Month by month"
+msgstr "Mes a mes"
+
+msgid "How it is counted"
+msgstr "Cómo se cuenta"
+
+msgid "Count visitors that arrive from AI assistants"
+msgstr "Contar las visitas que llegan desde las IA"
+
+msgid "A tiny script (under 1 KB) notes \"1 visit from ChatGPT to this page\" when someone arrives from an assistant. No cookies, no IP address, no personal data, no external services: everything stays in your database, so no cookie banner is needed for it. Some assistants hide where the visit comes from, so the real number can be higher."
+msgstr "Un código muy pequeño (menos de 1 KB) apunta «1 visita desde ChatGPT a esta página» cuando alguien llega desde una IA. Sin cookies, sin IP, sin datos personales y sin servicios externos: todo se queda en tu base de datos, así que no necesita aviso de cookies. Algunas IA esconden de dónde viene la visita, así que el número real puede ser mayor."
+
+msgid "Check all your pages at once and see the worst ones first"
+msgstr "Revisar todas tus páginas de golpe y ver primero las peores"
+
+msgid "Monthly \"SEO + GEO\" report for your client, ready to save as PDF, with your agency logo"
+msgstr "Informe mensual «SEO + GEO» para tu cliente, listo para guardar en PDF, con el logo de tu agencia"
+
+msgid "History of \"Ask the AI\" with month-by-month chart"
+msgstr "Historial de «Pregúntale a la IA» con gráfica mes a mes"
+
+msgid "Export the visits from AI to CSV"
+msgstr "Exportar las visitas desde IA a CSV"
+
+msgid "Which AI crawlers visit you, when, and whether they are real or fake"
+msgstr "Qué robots de IA te visitan, cuándo, y si son de verdad o falsos"
+
+msgid "Export and import the business card and questions between websites"
+msgstr "Exportar e importar la ficha y las preguntas entre webs"
+
+msgid "iacloud GEO Pro"
+msgstr "iacloud GEO Pro"
+
+msgid "Everything in the free version, plus:"
+msgstr "Todo lo de la versión gratis, y además:"
+
+msgid "See Pro plans"
+msgstr "Ver los planes Pro"
+
+msgid "Choose…"
+msgstr "Elegir…"
+
+msgid "Search: reads your pages to show them in AI answers"
+msgstr "Búsqueda: lee tus páginas para mostrarlas en las respuestas de la IA"
+
+msgid "Visit on request: opens your page when someone asks the AI about it"
+msgstr "Visita a petición: abre tu página cuando alguien le pregunta a la IA"
+
+msgid "Training: copies text to train AI models (brings no visitors)"
+msgstr "Entrenamiento: copia texto para entrenar modelos (no trae visitas)"
+
+msgid "Local business (general)"
+msgstr "Negocio local (general)"
+
+msgid "Professional services"
+msgstr "Servicios profesionales"
+
+msgid "Electrician"
+msgstr "Electricista"
+
+msgid "Plumber"
+msgstr "Fontanero"
+
+msgid "Heating and air conditioning"
+msgstr "Calefacción y aire acondicionado"
+
+msgid "Home and construction"
+msgstr "Hogar y construcción"
+
+msgid "Car workshop / automotive"
+msgstr "Taller / automoción"
+
+msgid "Restaurant"
+msgstr "Restaurante"
+
+msgid "Café or bar"
+msgstr "Cafetería o bar"
+
+msgid "Shop"
+msgstr "Tienda"
+
+msgid "Beauty salon"
+msgstr "Centro de estética"
+
+msgid "Hairdresser"
+msgstr "Peluquería"
+
+msgid "Health and beauty"
+msgstr "Salud y belleza"
+
+msgid "Medical or health clinic"
+msgstr "Clínica o centro médico"
+
+msgid "Dentist"
+msgstr "Dentista"
+
+msgid "Lawyer / legal services"
+msgstr "Abogado / servicios legales"
+
+msgid "Accountant / tax advisor"
+msgstr "Gestoría / asesoría fiscal"
+
+msgid "Real estate agency"
+msgstr "Inmobiliaria"
+
+msgid "School or academy"
+msgstr "Colegio o academia"
+
+msgid "Gym or sports centre"
+msgstr "Gimnasio o centro deportivo"
+
+msgid "Entertainment, events, DJ"
+msgstr "Ocio, eventos, DJ"
+
+msgid "Hotel or accommodation"
+msgstr "Hotel o alojamiento"
+
+msgid "Travel agency"
+msgstr "Agencia de viajes"
+
+msgid "Phone:"
+msgstr "Teléfono:"
+
+msgid "Email:"
+msgstr "Correo:"
+
+msgid "Area served:"
+msgstr "Zona:"
+
+msgid "Opening hours:"
+msgstr "Horario:"
+
+msgid "closed"
+msgstr "cerrado"
+
+msgid "Only pages of this website can be checked."
+msgstr "Solo se pueden revisar páginas de esta web."
+
+msgid "Your server is missing the PHP \"dom\" extension. Ask your hosting provider to enable it."
+msgstr "A tu servidor le falta la extensión «dom» de PHP. Pide a tu hosting que la active."
+
+msgid "The website could not download its own page (%s). Some hosting providers block a website from calling itself: ask them to allow \"loopback requests\"."
+msgstr "La web no ha podido descargar su propia página (%s). Algunos hostings impiden que una web se llame a sí misma: pídeles que permitan las «peticiones loopback»."
+
+msgid "The crawler can open the page"
+msgstr "El robot puede abrir la página"
+
+msgid "Your website blocks %1$s (error %2$d), but lets people in"
+msgstr "Tu web bloquea a %1$s (error %2$d), pero deja entrar a las personas"
+
+msgid "A security plugin, firewall or CDN (Cloudflare, Wordfence…) is stopping this crawler. Allow it there, or the AI will never read you."
+msgstr "Un plugin de seguridad, un cortafuegos o una CDN (Cloudflare, Wordfence…) está frenando a este robot. Déjalo pasar ahí o la IA no te leerá nunca."
+
+msgid "The page answers with error %d"
+msgstr "La página responde con error %d"
+
+msgid "Check that the address is right and that the page is published."
+msgstr "Comprueba que la dirección está bien y que la página está publicada."
+
+msgid "WordPress asks search engines not to index this site"
+msgstr "WordPress pide a los buscadores que no indexen esta web"
+
+msgid "Untick \"Discourage search engines from indexing this site\" in Settings > Reading."
+msgstr "Desmarca «Pedir a los motores de búsqueda que no indexen este sitio» en Ajustes > Lectura."
+
+msgid "Your robots.txt does not let %s in"
+msgstr "Tu robots.txt no deja entrar a %s"
+
+msgid "Open the \"AI crawlers\" tab to let it in."
+msgstr "Abre la pestaña «Robots de IA» para dejarle entrar."
+
+msgid "Your robots.txt lets the crawler in"
+msgstr "Tu robots.txt deja entrar al robot"
+
+msgid "The page says \"noindex\": search engines and AI will leave it out"
+msgstr "La página dice «noindex»: los buscadores y las IA la dejarán fuera"
+
+msgid "Remove \"noindex\" in your SEO plugin if this page should be found."
+msgstr "Quita el «noindex» en tu plugin de SEO si quieres que esta página se encuentre."
+
+msgid "The page is slow to load (%s s)"
+msgstr "La página tarda en cargar (%s s)"
+
+msgid "Crawlers give up on slow pages. A cache plugin and lighter images help."
+msgstr "Los robots abandonan las páginas lentas. Ayudan un plugin de caché e imágenes más ligeras."
+
+msgid "The page has no title"
+msgstr "La página no tiene título"
+
+msgid "Give it a clear title with what you do and where."
+msgstr "Ponle un título claro con lo que haces y dónde."
+
+msgid "The title has %d characters"
+msgstr "El título tiene %d caracteres"
+
+msgid "Between 15 and 65 characters is best, so it is not cut in search results."
+msgstr "Lo mejor es entre 15 y 65 caracteres, para que no se corte en los resultados de búsqueda."
+
+msgid "Title of a good length"
+msgstr "Título de buena longitud"
+
+msgid "No meta description"
+msgstr "Sin metadescripción"
+
+msgid "Write a sentence or two summarising the page (your SEO plugin has a box for it)."
+msgstr "Escribe una o dos frases que resuman la página (tu plugin de SEO tiene una casilla para ello)."
+
+msgid "Has a meta description"
+msgstr "Tiene metadescripción"
+
+msgid "One main heading (H1)"
+msgstr "Un título principal (H1)"
+
+msgid "No main heading (H1)"
+msgstr "Sin título principal (H1)"
+
+msgid "Add one H1 that says what the page is about."
+msgstr "Añade un H1 que diga de qué trata la página."
+
+msgid "%d main headings (H1)"
+msgstr "%d títulos principales (H1)"
+
+msgid "Leave just one H1 and turn the others into H2."
+msgstr "Deja un solo H1 y convierte los demás en H2."
+
+msgid "Organised with subheadings"
+msgstr "Organizada con subtítulos"
+
+msgid "Few subheadings (H2)"
+msgstr "Pocos subtítulos (H2)"
+
+msgid "Split the text into sections with H2 subheadings: people and AI find answers faster."
+msgstr "Divide el texto en apartados con subtítulos H2: las personas y la IA encuentran antes las respuestas."
+
+msgid "%s words of text the crawler can read"
+msgstr "%s palabras de texto que el robot puede leer"
+
+msgid "Only %s words of text"
+msgstr "Solo %s palabras de texto"
+
+msgid "Explain more: what you do, for whom, where, prices and common questions. 300 words or more is a good start."
+msgstr "Explica más: qué haces, para quién, dónde, precios y preguntas habituales. 300 palabras o más es un buen comienzo."
+
+msgid "Almost no text (%s words)"
+msgstr "Casi sin texto (%s palabras)"
+
+msgid "With so little text, Google and AI have nothing to understand or quote."
+msgstr "Con tan poco texto, Google y las IA no tienen nada que entender ni citar."
+
+msgid "%1$d of %2$d images have no alternative text"
+msgstr "%1$d de %2$d imágenes no tienen texto alternativo"
+
+msgid "Describe each image in its \"Alternative text\" field in the Media Library."
+msgstr "Describe cada imagen en su campo «Texto alternativo» de la biblioteca de medios."
+
+msgid "All images have alternative text"
+msgstr "Todas las imágenes tienen texto alternativo"
+
+msgid "Few links to other pages of your website"
+msgstr "Pocos enlaces a otras páginas de tu web"
+
+msgid "Link to your services, contact page and related articles."
+msgstr "Enlaza a tus servicios, a la página de contacto y a artículos relacionados."
+
+msgid "The page does not say its language"
+msgstr "La página no dice en qué idioma está"
+
+msgid "Your theme should add the lang attribute; check Settings > General > Site language."
+msgstr "Tu tema debería añadir el atributo lang; revisa Ajustes > Generales > Idioma del sitio."
+
+msgid "Starts with a clear paragraph"
+msgstr "Empieza con un párrafo claro"
+
+msgid "No short, direct answer at the start"
+msgstr "Falta una respuesta corta y directa al principio"
+
+msgid "Open with 2–3 sentences that answer: what is this, for whom and where. AI often quotes exactly that paragraph."
+msgstr "Empieza con 2–3 frases que respondan: qué es, para quién y dónde. La IA suele citar justo ese párrafo."
+
+msgid "Business card for AI found (%s)"
+msgstr "Ficha del negocio para la IA encontrada (%s)"
+
+msgid "No business card (structured data) on this page"
+msgstr "No hay ficha del negocio (datos estructurados) en esta página"
+
+msgid "Fill in the \"Business card\" tab: name, address, opening hours and phone in the format Google and AI understand."
+msgstr "Rellena la pestaña «Ficha del negocio»: nombre, dirección, horario y teléfono en el formato que entienden Google y las IA."
+
+msgid "Some structured data is broken"
+msgstr "Hay datos estructurados rotos"
+
+msgid "A JSON-LD block cannot be read. Check it with Google's Rich Results Test."
+msgstr "No se puede leer un bloque JSON-LD. Revísalo con la prueba de resultados enriquecidos de Google."
+
+msgid "Your phone number is written on the page"
+msgstr "Tu teléfono está escrito en la página"
+
+msgid "Your phone is only inside a button, not written as text"
+msgstr "Tu teléfono solo está dentro de un botón, no escrito como texto"
+
+msgid "Write the number as text too (for example in the footer, or with the [iacaiv_business_card] shortcode)."
+msgstr "Escribe también el número como texto (por ejemplo en el pie, o con el código corto [iacaiv_business_card])."
+
+msgid "Your phone number does not appear on the page"
+msgstr "Tu teléfono no aparece en la página"
+
+msgid "Show it as text, for example with the [iacaiv_business_card] shortcode."
+msgstr "Muéstralo como texto, por ejemplo con el código corto [iacaiv_business_card]."
+
+msgid "There is a call button, but the business card has no phone"
+msgstr "Hay un botón de llamar, pero la ficha del negocio no tiene teléfono"
+
+msgid "Add your phone in the \"Business card\" tab so it can be checked."
+msgstr "Añade tu teléfono en la pestaña «Ficha del negocio» para poder comprobarlo."
+
+msgid "Mentions where you are (%s)"
+msgstr "Dice dónde estás (%s)"
+
+msgid "The text does not mention %s"
+msgstr "El texto no menciona %s"
+
+msgid "Say where you work in the text: AI recommends local businesses when the place is clear."
+msgstr "Di en el texto dónde trabajas: la IA recomienda negocios locales cuando el lugar está claro."
+
+msgid "Answers common questions"
+msgstr "Responde preguntas habituales"
+
+msgid "No questions and answers"
+msgstr "Sin preguntas y respuestas"
+
+msgid "Add a few questions your customers ask, as headings ending in \"?\", each with a short answer."
+msgstr "Añade algunas preguntas que hacen tus clientes, como títulos que acaben en «?», cada una con una respuesta corta."
+
+msgid "Shows when it was last updated"
+msgstr "Indica cuándo se actualizó"
+
+msgid "No update date"
+msgstr "Sin fecha de actualización"
+
+msgid "AI prefers recent information. Most SEO plugins add the date; on pages, mention \"Updated in…\" when it matters."
+msgstr "La IA prefiere información reciente. La mayoría de plugins de SEO añaden la fecha; en las páginas, indica «Actualizado en…» cuando importe."
+
+msgid "%s words"
+msgstr "%s palabras"
+
+msgid "Only %s words"
+msgstr "Solo %s palabras"
+
+msgid "Aim for 300 words or more."
+msgstr "Intenta llegar a 300 palabras o más."
+
+msgid "Has subheadings (H2)"
+msgstr "Tiene subtítulos (H2)"
+
+msgid "Split the text into sections."
+msgstr "Divide el texto en apartados."
+
+msgid "Answers questions"
+msgstr "Responde preguntas"
+
+msgid "Add 2–3 headings ending in \"?\" with short answers."
+msgstr "Añade 2–3 títulos que acaben en «?» con respuestas cortas."
+
+msgid "Clear opening paragraph"
+msgstr "Párrafo inicial claro"
+
+msgid "Open with 2–3 sentences: what, for whom, where."
+msgstr "Empieza con 2–3 frases: qué, para quién, dónde."
+
+msgid "%d image without alternative text"
+msgid_plural "%d images without alternative text"
+msgstr[0] "%d imagen sin texto alternativo"
+msgstr[1] "%d imágenes sin texto alternativo"
+
+msgid "Describe them in the image settings."
+msgstr "Descríbelas en los ajustes de la imagen."
+
+msgid "Images described"
+msgstr "Imágenes descritas"
+
+msgid "Links to other pages"
+msgstr "Enlaza a otras páginas"
+
+msgid "Few links to your other pages"
+msgstr "Pocos enlaces a tus otras páginas"
+
+msgid "Link to services or contact."
+msgstr "Enlaza a servicios o contacto."
+
+msgid "\"How AI sees you\" on %s"
+msgstr "«Así te ve la IA» el %s"
+
+msgid "Checks of the saved content. Save to update."
+msgstr "Revisión del contenido guardado. Guarda para actualizar."
+
+msgid "How AI sees this page"
+msgstr "Así ve la IA esta página"
+
+msgid "Publish it to see how AI reads it."
+msgstr "Publícala para ver cómo la lee la IA."
+
+msgid "I appear"
+msgstr "Salgo yo"
+
+msgid "Others appear"
+msgstr "Sale la competencia"
+
+msgid "No businesses named"
+msgstr "No nombra a nadie"
+
+msgid "Which %1$s would you recommend in %2$s?"
+msgstr "¿Qué %1$s me recomiendas en %2$s?"
+
+msgid "Where can I hire %1$s in %2$s?"
+msgstr "¿Dónde puedo contratar %1$s en %2$s?"
+
+msgid "Which is the best %1$s in %2$s?"
+msgstr "¿Cuál es el mejor %1$s de %2$s?"
+
+msgid "What do you know about %1$s in %2$s? Is it recommended?"
+msgstr "¿Qué sabes de %1$s en %2$s? ¿Es recomendable?"
+
+msgid "What do you know about %s? Is it recommended?"
+msgstr "¿Qué sabes de %s? ¿Es recomendable?"
+
+msgid "What are the opening hours and phone number of %s?"
+msgstr "¿Cuál es el horario y el teléfono de %s?"
+
+msgid "I need %1$s near %2$s. Who can do it?"
+msgstr "Necesito %1$s cerca de %2$s. ¿Quién me lo puede hacer?"
+
+msgid "Monday"
+msgstr "Lunes"
+
+msgid "Tuesday"
+msgstr "Martes"
+
+msgid "Wednesday"
+msgstr "Miércoles"
+
+msgid "Thursday"
+msgstr "Jueves"
+
+msgid "Friday"
+msgstr "Viernes"
+
+msgid "Saturday"
+msgstr "Sábado"
+
+msgid "Sunday"
+msgstr "Domingo"
+
+msgid "All pages"
+msgstr "Todas las páginas"
+
+msgid "Client report"
+msgstr "Informe para el cliente"
+
+msgid "Crawler visits"
+msgstr "Robots que entran"
+
+msgid "Export / import"
+msgstr "Exportar / importar"
+
+msgid "Check all your pages at once"
+msgstr "Revisa todas tus páginas de golpe"
+
+msgid "Each page is checked one after another, like \"How AI sees you\". Keep this tab open until it finishes (about 5 seconds per page). The worst pages come first."
+msgstr "Se revisa cada página una tras otra, como en «Así te ve la IA». Deja esta pestaña abierta hasta que acabe (unos 5 segundos por página). Las peores salen primero."
+
+msgid "Check all"
+msgstr "Revisar todas"
+
+msgid "Only pages never checked"
+msgstr "Solo las que nunca se han revisado"
+
+msgid "Stop"
+msgstr "Parar"
+
+msgid "Page"
+msgstr "Página"
+
+msgid "What to fix first"
+msgstr "Qué arreglar primero"
+
+msgid "Checked"
+msgstr "Revisada"
+
+msgid "How often you appear, month by month"
+msgstr "Cuántas veces sales, mes a mes"
+
+msgid "Percentage of answers where you appear."
+msgstr "Porcentaje de respuestas en las que sales."
+
+msgid "Latest notes"
+msgstr "Últimas anotaciones"
+
+msgid "Download all visits (CSV)"
+msgstr "Descargar todas las visitas (CSV)"
+
+msgid "\"SEO + GEO\" report for your client"
+msgstr "Informe «SEO + GEO» para tu cliente"
+
+msgid "A clear summary with your brand: score of every page checked, what to fix, the business card, the AI answers you noted and the visits from AI. It opens in a new tab: use \"Save as PDF\" in the print window."
+msgstr "Un resumen claro con tu marca: nota de cada página revisada, qué arreglar, la ficha del negocio, las respuestas de las IA que has apuntado y las visitas desde IA. Se abre en otra pestaña: usa «Guardar como PDF» en la ventana de imprimir."
+
+msgid "Create report"
+msgstr "Crear informe"
+
+msgid "Tip: run \"All pages\" first so the report is up to date."
+msgstr "Consejo: pasa antes «Todas las páginas» para que el informe esté al día."
+
+msgid "Your brand on the report"
+msgstr "Tu marca en el informe"
+
+msgid "Agency or company name"
+msgstr "Nombre de la agencia o empresa"
+
+msgid "If empty and iacloud White Label is installed, its login logo is used."
+msgstr "Si lo dejas vacío y tienes instalado iacloud White Label, se usa su logo de acceso."
+
+msgid "Main colour"
+msgstr "Color principal"
+
+msgid "SEO + GEO report — %s"
+msgstr "Informe SEO + GEO — %s"
+
+msgid "Save as PDF / Print"
+msgstr "Guardar en PDF / Imprimir"
+
+msgid "Can Google and AI assistants find you?"
+msgstr "¿Te encuentran Google y las IA?"
+
+msgid "SEO + GEO report: how search engines and AI assistants (ChatGPT, Gemini, Perplexity…) read and recommend this website."
+msgstr "Informe SEO + GEO: cómo leen y recomiendan esta web los buscadores y las IA (ChatGPT, Gemini, Perplexity…)."
+
+msgid "Average score (out of 100)"
+msgstr "Nota media (sobre 100)"
+
+msgid "Pages checked"
+msgstr "Páginas revisadas"
+
+msgid "Business card complete"
+msgstr "Ficha del negocio completa"
+
+msgid "Visitors from AI (30 days)"
+msgstr "Visitas desde IA (30 días)"
+
+msgid "previous: %s"
+msgstr "anterior: %s"
+
+msgid "Not checked yet."
+msgstr "Aún no se ha revisado."
+
+msgid "Pages, from worst to best"
+msgstr "Páginas, de peor a mejor"
+
+msgid "Open doors to AI"
+msgstr "Puertas abiertas a la IA"
+
+msgid "Search engines may index the website."
+msgstr "Los buscadores pueden indexar la web."
+
+msgid "The website asks search engines NOT to index it."
+msgstr "La web pide a los buscadores que NO la indexen."
+
+msgid "Blocked crawlers: %s."
+msgstr "Robots bloqueados: %s."
+
+msgid "No AI crawler is blocked."
+msgstr "No hay ningún robot de IA bloqueado."
+
+msgid "Business card for Google and AI"
+msgstr "Ficha del negocio para Google y las IA"
+
+msgid "Not filled in yet."
+msgstr "Aún sin rellenar."
+
+msgid "No answers noted yet."
+msgstr "Aún no hay respuestas apuntadas."
+
+msgid "Most visited pages:"
+msgstr "Páginas más visitadas:"
+
+msgid "No visitors from AI assistants yet."
+msgstr "Aún no han llegado visitas desde las IA."
+
+msgid "There is no trick to appear in AI answers: they read the website like a search engine. Clear text in the page, good SEO, a complete business card and open doors to their crawlers are what work. AI answers change from day to day; this report is a snapshot."
+msgstr "No hay ningún truco para salir en las respuestas de las IA: leen la web como un buscador. Lo que funciona es texto claro en la página, buen SEO, una ficha del negocio completa y la puerta abierta a sus robots. Las respuestas de las IA cambian de un día para otro: este informe es una foto del momento."
+
+msgid "Prepared by %s with iacloud GEO."
+msgstr "Preparado por %s con iacloud GEO."
+
+msgid "Real"
+msgstr "De verdad"
+
+msgid "Fake (pretends to be it)"
+msgstr "Falso (se hace pasar por él)"
+
+msgid "Cannot tell"
+msgstr "No se sabe"
+
+msgid "Which AI crawlers visit you"
+msgstr "Qué robots de IA te visitan"
+
+msgid "Note visits of AI crawlers, Google and Bing (only a counter per day and page)"
+msgstr "Apuntar las visitas de los robots de IA, Google y Bing (solo un contador por día y página)"
+
+msgid "Pages served from a cache (cache plugin, Cloudflare…) may not reach WordPress, so some visits are not counted. Google and Bing are verified with their DNS; OpenAI and Perplexity with their official IP lists."
+msgstr "Las páginas servidas desde una caché (plugin de caché, Cloudflare…) pueden no llegar a WordPress, así que algunas visitas no se cuentan. Google y Bing se verifican con su DNS; OpenAI y Perplexity, con sus listas oficiales de IP."
+
+msgid "Last 30 days"
+msgstr "Últimos 30 días"
+
+msgid "Is it real?"
+msgstr "¿Es de verdad?"
+
+msgid "Visits"
+msgstr "Visitas"
+
+msgid "Last"
+msgstr "Última"
+
+msgid "No crawler visits noted yet."
+msgstr "Aún no hay visitas de robots apuntadas."
+
+msgid "Pages they read most"
+msgstr "Páginas que más leen"
+
+msgid "Official IP lists"
+msgstr "Listas oficiales de IP"
+
+msgid "Downloaded on %s."
+msgstr "Descargadas el %s."
+
+msgid "Not downloaded yet: OpenAI and Perplexity visits show as \"Cannot tell\"."
+msgstr "Aún no descargadas: las visitas de OpenAI y Perplexity salen como «No se sabe»."
+
+msgid "The button connects to openai.com and perplexity.ai to download their public lists. Nothing is sent about your website."
+msgstr "El botón se conecta a openai.com y perplexity.ai para descargar sus listas públicas. No se envía nada de tu web."
+
+msgid "Download / update the lists"
+msgstr "Descargar / actualizar las listas"
+
+msgid "Export"
+msgstr "Exportar"
+
+msgid "Business card, questions, crawler switches and report brand, in a file you can import on another website."
+msgstr "Ficha del negocio, preguntas, robots y marca del informe, en un archivo que puedes importar en otra web."
+
+msgid "Download settings"
+msgstr "Descargar ajustes"
+
+msgid "Import"
+msgstr "Importar"
+
+msgid "It replaces the current settings of this website."
+msgstr "Sustituye los ajustes actuales de esta web."
+
+msgid "The file is too big: an iacloud GEO export is only a few KB."
+msgstr "El archivo es demasiado grande: una exportación de iacloud GEO solo ocupa unos pocos KB."
+
+msgid "This file is not an iacloud GEO export."
+msgstr "Este archivo no es una exportación de iacloud GEO."

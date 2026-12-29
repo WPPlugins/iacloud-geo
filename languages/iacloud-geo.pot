@@ -1,0 +1,1631 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the iacloud GEO package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: iacloud GEO 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-09 15:27+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: includes/class-admin.php:39 includes/class-admin.php:40
+#: includes/class-admin.php:333 includes/class-metabox.php:30
+msgid "iacloud GEO"
+msgstr ""
+
+#: includes/class-admin.php:58
+msgid "Open"
+msgstr ""
+
+#. translators: %d: score out of 100.
+#: includes/class-admin.php:100
+#, php-format
+msgid "Score: %d out of 100"
+msgstr ""
+
+#: includes/class-admin.php:178
+msgid "Downloading the page as the crawler does…"
+msgstr ""
+
+#: includes/class-admin.php:179
+msgid "Comparing with what a person sees…"
+msgstr ""
+
+#: includes/class-admin.php:180
+msgid "Something went wrong. Try again in a moment."
+msgstr ""
+
+#: includes/class-admin.php:181
+msgid "Can the AI get in?"
+msgstr ""
+
+#: includes/class-admin.php:182
+msgid "SEO: Google basics"
+msgstr ""
+
+#: includes/class-admin.php:183
+msgid "GEO: easy for AI to understand and quote"
+msgstr ""
+
+#: includes/class-admin.php:184
+msgid "A person sees"
+msgstr ""
+
+#: includes/class-admin.php:185
+msgid "The AI reads"
+msgstr ""
+
+#: includes/class-admin.php:186
+msgid "words"
+msgstr ""
+
+#. translators: %d: number of text blocks.
+#: includes/class-admin.php:188
+#, php-format
+msgid "%d pieces of text only appear with JavaScript: the AI does not see them"
+msgstr ""
+
+#: includes/class-admin.php:189
+msgid ""
+"Tabs, sliders, accordions or effects that load text with JavaScript. Put the "
+"important text directly in the page, or use blocks that write it in the HTML."
+msgstr ""
+
+#: includes/class-admin.php:190
+msgid "Everything a person reads is also in the HTML: the AI sees it"
+msgstr ""
+
+#: includes/class-admin.php:191
+msgid "Text the AI does not see"
+msgstr ""
+
+#: includes/class-admin.php:192
+msgid ""
+"The page could not be opened here to compare it with what a person sees (it "
+"may forbid being shown in a frame). The other checks are still valid."
+msgstr ""
+
+#: includes/class-admin.php:193
+msgid "See the text exactly as the AI reads it"
+msgstr ""
+
+#: includes/class-admin.php:194
+msgid "Headings the AI reads"
+msgstr ""
+
+#: includes/class-admin.php:195
+msgid "robots.txt: who may read this page"
+msgstr ""
+
+#: includes/class-admin.php:196
+msgid "Allowed"
+msgstr ""
+
+#: includes/class-admin.php:197
+msgid "Blocked"
+msgstr ""
+
+#: includes/class-admin.php:198
+msgid "Unknown"
+msgstr ""
+
+#: includes/class-admin.php:199 includes/pro/class-pro__premium_only.php:148
+#: includes/pro/class-pro__premium_only.php:429
+msgid "Score"
+msgstr ""
+
+#: includes/class-admin.php:200
+msgid "Structured data found"
+msgstr ""
+
+#: includes/class-admin.php:201
+msgid "none"
+msgstr ""
+
+#: includes/class-admin.php:202
+msgid "Question copied. Paste it in the chat (Ctrl+V or ⌘+V)."
+msgstr ""
+
+#: includes/class-admin.php:203
+msgid "Saved"
+msgstr ""
+
+#: includes/class-admin.php:204
+msgid "Choose image"
+msgstr ""
+
+#: includes/class-admin.php:205
+msgid "Use this image"
+msgstr ""
+
+#: includes/class-admin.php:206
+msgid "s"
+msgstr ""
+
+#: includes/class-admin.php:219
+msgid "Overview"
+msgstr ""
+
+#: includes/class-admin.php:220
+msgid "How AI sees you"
+msgstr ""
+
+#: includes/class-admin.php:221 includes/class-admin.php:441
+msgid "Ask the AI"
+msgstr ""
+
+#: includes/class-admin.php:222 includes/class-admin.php:421
+msgid "Business card"
+msgstr ""
+
+#: includes/class-admin.php:223 includes/class-admin.php:469
+msgid "AI crawlers"
+msgstr ""
+
+#: includes/class-admin.php:224
+msgid "Visits from AI"
+msgstr ""
+
+#: includes/class-admin.php:233 includes/class-admin.php:336
+msgid "Pro"
+msgstr ""
+
+#: includes/class-admin.php:243 includes/class-inspector.php:122
+#: includes/pro/class-pro__premium_only.php:243
+#: includes/pro/class-pro__premium_only.php:319
+#: includes/pro/class-pro__premium_only.php:728
+#: includes/pro/class-pro__premium_only.php:889
+#: includes/pro/class-pro__premium_only.php:919
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-admin.php:312
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-admin.php:334
+msgid "Can Google and AI assistants find you? Find out, and see what to fix."
+msgstr ""
+
+#: includes/class-admin.php:336
+msgid "Free"
+msgstr ""
+
+#: includes/class-admin.php:341
+msgid "Changes saved."
+msgstr ""
+
+#: includes/class-admin.php:345
+msgid "iacloud GEO sections"
+msgstr ""
+
+#: includes/class-admin.php:391
+msgid "Your home page, as AI reads it"
+msgstr ""
+
+#. translators: 1: number of problems, 2: number of improvements.
+#: includes/class-admin.php:396
+#, php-format
+msgid "Problems: %1$d · improvements: %2$d"
+msgstr ""
+
+#. translators: %s: date.
+#: includes/class-admin.php:402
+#, php-format
+msgid "Checked on %s."
+msgstr ""
+
+#: includes/class-admin.php:406
+msgid "Not checked yet. It takes 10 seconds."
+msgstr ""
+
+#: includes/class-admin.php:408
+msgid "Check my home page"
+msgstr ""
+
+#: includes/class-admin.php:414 includes/pro/class-pro__premium_only.php:479
+msgid "Visitors sent by AI (30 days)"
+msgstr ""
+
+#: includes/class-admin.php:416
+msgid "See details"
+msgstr ""
+
+#: includes/class-admin.php:416
+msgid "Counting is switched off."
+msgstr ""
+
+#: includes/class-admin.php:424
+msgid "Fill in the card"
+msgstr ""
+
+#: includes/class-admin.php:429 includes/pro/class-pro__premium_only.php:463
+msgid "Do AI assistants recommend you?"
+msgstr ""
+
+#: includes/class-admin.php:439
+msgid ""
+"Ask ChatGPT, Gemini or Perplexity what your customers would ask, and note if "
+"you appear."
+msgstr ""
+
+#: includes/class-admin.php:447
+msgid "Is the door open?"
+msgstr ""
+
+#: includes/class-admin.php:451
+msgid "Search engines may index your site"
+msgstr ""
+
+#: includes/class-admin.php:453
+msgid "Your site asks search engines not to index it"
+msgstr ""
+
+#: includes/class-admin.php:453
+msgid "Settings > Reading."
+msgstr ""
+
+#. translators: %s: list of crawlers.
+#: includes/class-admin.php:459
+#, php-format
+msgid "You are blocking AI search crawlers: %s"
+msgstr ""
+
+#: includes/class-admin.php:463
+msgid "AI search crawlers are allowed in"
+msgstr ""
+
+#: includes/class-admin.php:466
+msgid ""
+"Your site has its own robots.txt file: the crawler switches cannot change it"
+msgstr ""
+
+#: includes/class-admin.php:475
+msgid "The honest truth about GEO"
+msgstr ""
+
+#: includes/class-admin.php:477
+msgid ""
+"There is no magic trick to appear in AI answers. AI assistants use search "
+"engines and read your pages like any crawler: clear text in the HTML, good "
+"SEO, a complete business card and open doors to their crawlers. That is "
+"exactly what this plugin checks."
+msgstr ""
+
+#: includes/class-admin.php:502
+msgid "See your page the way an AI crawler reads it"
+msgstr ""
+
+#: includes/class-admin.php:503
+msgid ""
+"ChatGPT and Claude crawlers do not run JavaScript: they only read the HTML "
+"your server sends. We download the page the same way and compare it with "
+"what a person sees."
+msgstr ""
+
+#: includes/class-admin.php:505
+msgid "Page address"
+msgstr ""
+
+#: includes/class-admin.php:508 includes/pro/class-pro__premium_only.php:113
+#: includes/pro/class-pro__premium_only.php:416
+msgid "Home page"
+msgstr ""
+
+#: includes/class-admin.php:513 includes/class-admin.php:723
+#: includes/pro/class-pro__premium_only.php:790
+msgid "Crawler"
+msgstr ""
+
+#: includes/class-admin.php:519
+msgid "Check"
+msgstr ""
+
+#: includes/class-admin.php:537
+msgid "Ask the AI what your customers would ask"
+msgstr ""
+
+#: includes/class-admin.php:538
+msgid ""
+"Click an assistant: it opens in a new tab with the question ready (Gemini "
+"and Copilot: the question is copied, paste it). Then note what happened. "
+"Answers change from day to day, so check again every month."
+msgstr ""
+
+#: includes/class-admin.php:540
+msgid ""
+"Fill in the business card (name, activity and city) and questions will be "
+"suggested, or write your own below."
+msgstr ""
+
+#: includes/class-admin.php:545
+msgid "Your questions."
+msgstr ""
+
+#: includes/class-admin.php:545
+msgid "Questions suggested from your business card."
+msgstr ""
+
+#: includes/class-admin.php:581
+msgid "Your own questions"
+msgstr ""
+
+#. translators: %d: maximum number of questions.
+#: includes/class-admin.php:586
+#, php-format
+msgid ""
+"One per line. Leave it empty to use the suggested ones. Up to %d are shown."
+msgstr ""
+
+#: includes/class-admin.php:606
+msgid "What you do"
+msgstr ""
+
+#: includes/class-admin.php:608
+msgid "Business name"
+msgstr ""
+
+#: includes/class-admin.php:611
+msgid "Type of business"
+msgstr ""
+
+#: includes/class-admin.php:619
+msgid "Your activity in a few words"
+msgstr ""
+
+#: includes/class-admin.php:619
+msgid ""
+"As a customer would say it: \"electrician\", \"DJ for weddings\", \"Italian "
+"restaurant\"."
+msgstr ""
+
+#: includes/class-admin.php:620
+msgid "Description"
+msgstr ""
+
+#: includes/class-admin.php:620
+msgid "2–3 sentences: what you do, for whom and where."
+msgstr ""
+
+#: includes/class-admin.php:621
+msgid "Main services"
+msgstr ""
+
+#: includes/class-admin.php:621
+msgid "One per line."
+msgstr ""
+
+#: includes/class-admin.php:622
+msgid "Price range"
+msgstr ""
+
+#: includes/class-admin.php:622
+msgid "Optional. For example \"€€\" or \"From 300 €\"."
+msgstr ""
+
+#: includes/class-admin.php:626
+msgid "Where and how to contact you"
+msgstr ""
+
+#: includes/class-admin.php:628
+msgid "Phone"
+msgstr ""
+
+#: includes/class-admin.php:629
+msgid "WhatsApp"
+msgstr ""
+
+#: includes/class-admin.php:629
+msgid "Optional. With country code, for example +34 600 000 000."
+msgstr ""
+
+#: includes/class-admin.php:630
+msgid "Email"
+msgstr ""
+
+#: includes/class-admin.php:631
+msgid "Street and number"
+msgstr ""
+
+#: includes/class-admin.php:631
+msgid "Leave it empty if customers do not come to you."
+msgstr ""
+
+#: includes/class-admin.php:635
+msgid "Postcode"
+msgstr ""
+
+#: includes/class-admin.php:636
+msgid "Town or city"
+msgstr ""
+
+#: includes/class-admin.php:641
+msgid "Province or region"
+msgstr ""
+
+#: includes/class-admin.php:642
+msgid "Country (2 letters)"
+msgstr ""
+
+#: includes/class-admin.php:645
+msgid "Area you serve"
+msgstr ""
+
+#: includes/class-admin.php:645
+msgid "Towns or areas, separated by commas."
+msgstr ""
+
+#: includes/class-admin.php:648
+msgid "Latitude"
+msgstr ""
+
+#: includes/class-admin.php:648
+msgid "Optional (Google Maps: right click on your location)."
+msgstr ""
+
+#: includes/class-admin.php:649
+msgid "Longitude"
+msgstr ""
+
+#: includes/class-admin.php:654
+msgid "Opening hours"
+msgstr ""
+
+#: includes/class-admin.php:655
+msgid "For example \"09:00-14:00, 17:00-20:00\", \"24h\", or empty if closed."
+msgstr ""
+
+#: includes/class-admin.php:666
+msgid "Image and profiles"
+msgstr ""
+
+#: includes/class-admin.php:668 includes/pro/class-pro__premium_only.php:303
+msgid "Logo"
+msgstr ""
+
+#: includes/class-admin.php:669
+msgid "Photo of the business"
+msgstr ""
+
+#: includes/class-admin.php:670
+msgid "Your profiles elsewhere"
+msgstr ""
+
+#: includes/class-admin.php:670
+msgid ""
+"One address per line: Google Business Profile, Facebook, Instagram, "
+"LinkedIn… They help AI confirm who you are."
+msgstr ""
+
+#: includes/class-admin.php:676
+msgid "Publishing"
+msgstr ""
+
+#: includes/class-admin.php:677
+msgid "Add the business card to the home page (structured data)"
+msgstr ""
+
+#. translators: %s: SEO plugin name.
+#: includes/class-admin.php:682
+#, php-format
+msgid ""
+"%s is active: the card is added to its own structured data, so nothing is "
+"repeated."
+msgstr ""
+
+#: includes/class-admin.php:686
+msgid ""
+"To show the same data as text (recommended, AI reads it better), add this "
+"shortcode to your footer or contact page:"
+msgstr ""
+
+#: includes/class-admin.php:689
+msgid "See the structured data"
+msgstr ""
+
+#: includes/class-admin.php:693
+msgid ""
+"The card is published when it has at least the name and a phone, email or "
+"town."
+msgstr ""
+
+#: includes/class-admin.php:709
+msgid "Let in the crawlers that bring you customers"
+msgstr ""
+
+#: includes/class-admin.php:710
+msgid ""
+"Search crawlers read your pages to show them in AI answers: if you block "
+"them, AI cannot recommend you. Training crawlers only copy text to train "
+"models; blocking them does not affect your visibility."
+msgstr ""
+
+#: includes/class-admin.php:712
+msgid ""
+"Your site asks search engines not to index it (Settings > Reading). "
+"WordPress adds \"noindex\" to every page, so Google and AI search engines "
+"leave it out of their results, even if their crawlers can read it."
+msgstr ""
+
+#: includes/class-admin.php:715
+msgid ""
+"Your site has its own robots.txt file, so WordPress cannot change it. Add "
+"these lines to that file by hand (or ask whoever manages your hosting):"
+msgstr ""
+
+#: includes/class-admin.php:715
+msgid "Nothing to add: no crawler is blocked."
+msgstr ""
+
+#: includes/class-admin.php:718
+msgid "Let them all in"
+msgstr ""
+
+#: includes/class-admin.php:719
+msgid "Only those that bring customers (block training)"
+msgstr ""
+
+#: includes/class-admin.php:724
+msgid "What it does"
+msgstr ""
+
+#: includes/class-admin.php:725
+msgid "Access"
+msgstr ""
+
+#: includes/class-admin.php:734
+msgid "Allow"
+msgstr ""
+
+#: includes/class-admin.php:735
+msgid "Block"
+msgstr ""
+
+#: includes/class-admin.php:742
+msgid ""
+"Googlebot and Bingbot are not listed: blocking them would remove you from "
+"Google and Bing (and from ChatGPT, which uses Bing)."
+msgstr ""
+
+#: includes/class-admin.php:743
+msgid "See your robots.txt"
+msgstr ""
+
+#: includes/class-admin.php:745
+msgid ""
+"robots.txt is a request that honest crawlers respect, not a lock. A firewall "
+"or security plugin can also block crawlers: \"How AI sees you\" detects it."
+msgstr ""
+
+#: includes/class-admin.php:765
+msgid "Last 30 days, by assistant"
+msgstr ""
+
+#: includes/class-admin.php:773
+msgid ""
+"No visitors from AI assistants yet. It is normal at the start: they appear "
+"when ChatGPT, Perplexity or Gemini show a link to your website and someone "
+"clicks it."
+msgstr ""
+
+#: includes/class-admin.php:777
+msgid "Pages they arrive at (30 days)"
+msgstr ""
+
+#: includes/class-admin.php:791
+msgid "Month by month"
+msgstr ""
+
+#: includes/class-admin.php:810
+msgid "How it is counted"
+msgstr ""
+
+#: includes/class-admin.php:812
+msgid "Count visitors that arrive from AI assistants"
+msgstr ""
+
+#: includes/class-admin.php:813
+msgid ""
+"A tiny script (under 1 KB) notes \"1 visit from ChatGPT to this page\" when "
+"someone arrives from an assistant. No cookies, no IP address, no personal "
+"data, no external services: everything stays in your database, so no cookie "
+"banner is needed for it. Some assistants hide where the visit comes from, so "
+"the real number can be higher."
+msgstr ""
+
+#: includes/class-admin.php:824
+msgid "Check all your pages at once and see the worst ones first"
+msgstr ""
+
+#: includes/class-admin.php:825
+msgid ""
+"Monthly \"SEO + GEO\" report for your client, ready to save as PDF, with "
+"your agency logo"
+msgstr ""
+
+#: includes/class-admin.php:826
+msgid "History of \"Ask the AI\" with month-by-month chart"
+msgstr ""
+
+#: includes/class-admin.php:827
+msgid "Export the visits from AI to CSV"
+msgstr ""
+
+#: includes/class-admin.php:828
+msgid "Which AI crawlers visit you, when, and whether they are real or fake"
+msgstr ""
+
+#: includes/class-admin.php:829
+msgid "Export and import the business card and questions between websites"
+msgstr ""
+
+#: includes/class-admin.php:833
+msgid "iacloud GEO Pro"
+msgstr ""
+
+#: includes/class-admin.php:834
+msgid "Everything in the free version, plus:"
+msgstr ""
+
+#: includes/class-admin.php:840
+msgid "See Pro plans"
+msgstr ""
+
+#: includes/class-admin.php:884
+msgid "Choose…"
+msgstr ""
+
+#: includes/class-bots.php:104
+msgid "Search: reads your pages to show them in AI answers"
+msgstr ""
+
+#: includes/class-bots.php:106
+msgid "Visit on request: opens your page when someone asks the AI about it"
+msgstr ""
+
+#: includes/class-bots.php:108
+msgid "Training: copies text to train AI models (brings no visitors)"
+msgstr ""
+
+#: includes/class-business.php:49
+msgid "Local business (general)"
+msgstr ""
+
+#: includes/class-business.php:50
+msgid "Professional services"
+msgstr ""
+
+#: includes/class-business.php:51
+msgid "Electrician"
+msgstr ""
+
+#: includes/class-business.php:52
+msgid "Plumber"
+msgstr ""
+
+#: includes/class-business.php:53
+msgid "Heating and air conditioning"
+msgstr ""
+
+#: includes/class-business.php:54
+msgid "Home and construction"
+msgstr ""
+
+#: includes/class-business.php:55
+msgid "Car workshop / automotive"
+msgstr ""
+
+#: includes/class-business.php:56
+msgid "Restaurant"
+msgstr ""
+
+#: includes/class-business.php:57
+msgid "Café or bar"
+msgstr ""
+
+#: includes/class-business.php:58
+msgid "Shop"
+msgstr ""
+
+#: includes/class-business.php:59
+msgid "Beauty salon"
+msgstr ""
+
+#: includes/class-business.php:60
+msgid "Hairdresser"
+msgstr ""
+
+#: includes/class-business.php:61
+msgid "Health and beauty"
+msgstr ""
+
+#: includes/class-business.php:62
+msgid "Medical or health clinic"
+msgstr ""
+
+#: includes/class-business.php:63
+msgid "Dentist"
+msgstr ""
+
+#: includes/class-business.php:64
+msgid "Lawyer / legal services"
+msgstr ""
+
+#: includes/class-business.php:65
+msgid "Accountant / tax advisor"
+msgstr ""
+
+#: includes/class-business.php:66
+msgid "Real estate agency"
+msgstr ""
+
+#: includes/class-business.php:67
+msgid "School or academy"
+msgstr ""
+
+#: includes/class-business.php:68
+msgid "Gym or sports centre"
+msgstr ""
+
+#: includes/class-business.php:69
+msgid "Entertainment, events, DJ"
+msgstr ""
+
+#: includes/class-business.php:70
+msgid "Hotel or accommodation"
+msgstr ""
+
+#: includes/class-business.php:71
+msgid "Travel agency"
+msgstr ""
+
+#: includes/class-business.php:330
+msgid "Phone:"
+msgstr ""
+
+#: includes/class-business.php:333
+msgid "Email:"
+msgstr ""
+
+#: includes/class-business.php:336
+msgid "Area served:"
+msgstr ""
+
+#: includes/class-business.php:339
+msgid "Opening hours:"
+msgstr ""
+
+#: includes/class-business.php:343
+msgid "closed"
+msgstr ""
+
+#: includes/class-inspector.php:133
+msgid "Only pages of this website can be checked."
+msgstr ""
+
+#: includes/class-inspector.php:218
+msgid ""
+"Your server is missing the PHP \"dom\" extension. Ask your hosting provider "
+"to enable it."
+msgstr ""
+
+#. translators: %s: error message.
+#: includes/class-inspector.php:230
+#, php-format
+msgid ""
+"The website could not download its own page (%s). Some hosting providers "
+"block a website from calling itself: ask them to allow \"loopback requests\"."
+msgstr ""
+
+#: includes/class-inspector.php:251
+msgid "The crawler can open the page"
+msgstr ""
+
+#. translators: 1: crawler name, 2: HTTP status code.
+#: includes/class-inspector.php:257
+#, php-format
+msgid "Your website blocks %1$s (error %2$d), but lets people in"
+msgstr ""
+
+#: includes/class-inspector.php:258
+msgid ""
+"A security plugin, firewall or CDN (Cloudflare, Wordfence…) is stopping this "
+"crawler. Allow it there, or the AI will never read you."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-inspector.php:265
+#, php-format
+msgid "The page answers with error %d"
+msgstr ""
+
+#: includes/class-inspector.php:266
+msgid "Check that the address is right and that the page is published."
+msgstr ""
+
+#: includes/class-inspector.php:274
+msgid "WordPress asks search engines not to index this site"
+msgstr ""
+
+#: includes/class-inspector.php:275
+msgid ""
+"Untick \"Discourage search engines from indexing this site\" in Settings > "
+"Reading."
+msgstr ""
+
+#. translators: %s: crawler name.
+#: includes/class-inspector.php:295
+#, php-format
+msgid "Your robots.txt does not let %s in"
+msgstr ""
+
+#: includes/class-inspector.php:296
+msgid "Open the \"AI crawlers\" tab to let it in."
+msgstr ""
+
+#: includes/class-inspector.php:299
+msgid "Your robots.txt lets the crawler in"
+msgstr ""
+
+#: includes/class-inspector.php:605
+msgid "The page says \"noindex\": search engines and AI will leave it out"
+msgstr ""
+
+#: includes/class-inspector.php:605
+msgid "Remove \"noindex\" in your SEO plugin if this page should be found."
+msgstr ""
+
+#. translators: %s: seconds.
+#: includes/class-inspector.php:609
+#, php-format
+msgid "The page is slow to load (%s s)"
+msgstr ""
+
+#: includes/class-inspector.php:609
+msgid "Crawlers give up on slow pages. A cache plugin and lighter images help."
+msgstr ""
+
+#: includes/class-inspector.php:615
+msgid "The page has no title"
+msgstr ""
+
+#: includes/class-inspector.php:615
+msgid "Give it a clear title with what you do and where."
+msgstr ""
+
+#. translators: %d: number of characters.
+#: includes/class-inspector.php:618
+#, php-format
+msgid "The title has %d characters"
+msgstr ""
+
+#: includes/class-inspector.php:618
+msgid ""
+"Between 15 and 65 characters is best, so it is not cut in search results."
+msgstr ""
+
+#: includes/class-inspector.php:620
+msgid "Title of a good length"
+msgstr ""
+
+#: includes/class-inspector.php:624
+msgid "No meta description"
+msgstr ""
+
+#: includes/class-inspector.php:624
+msgid ""
+"Write a sentence or two summarising the page (your SEO plugin has a box for "
+"it)."
+msgstr ""
+
+#: includes/class-inspector.php:626
+msgid "Has a meta description"
+msgstr ""
+
+#: includes/class-inspector.php:631
+msgid "One main heading (H1)"
+msgstr ""
+
+#: includes/class-inspector.php:633
+msgid "No main heading (H1)"
+msgstr ""
+
+#: includes/class-inspector.php:633
+msgid "Add one H1 that says what the page is about."
+msgstr ""
+
+#. translators: %d: number of H1 headings.
+#: includes/class-inspector.php:636
+#, php-format
+msgid "%d main headings (H1)"
+msgstr ""
+
+#: includes/class-inspector.php:636
+msgid "Leave just one H1 and turn the others into H2."
+msgstr ""
+
+#: includes/class-inspector.php:641
+msgid "Organised with subheadings"
+msgstr ""
+
+#: includes/class-inspector.php:643 includes/class-metabox.php:57
+msgid "Few subheadings (H2)"
+msgstr ""
+
+#: includes/class-inspector.php:643
+msgid ""
+"Split the text into sections with H2 subheadings: people and AI find answers "
+"faster."
+msgstr ""
+
+#. translators: %s: number of words.
+#: includes/class-inspector.php:649
+#, php-format
+msgid "%s words of text the crawler can read"
+msgstr ""
+
+#. translators: %s: number of words.
+#: includes/class-inspector.php:652
+#, php-format
+msgid "Only %s words of text"
+msgstr ""
+
+#: includes/class-inspector.php:652
+msgid ""
+"Explain more: what you do, for whom, where, prices and common questions. 300 "
+"words or more is a good start."
+msgstr ""
+
+#. translators: %s: number of words.
+#: includes/class-inspector.php:655
+#, php-format
+msgid "Almost no text (%s words)"
+msgstr ""
+
+#: includes/class-inspector.php:655
+msgid "With so little text, Google and AI have nothing to understand or quote."
+msgstr ""
+
+#. translators: 1: images without alt, 2: total images.
+#: includes/class-inspector.php:660
+#, php-format
+msgid "%1$d of %2$d images have no alternative text"
+msgstr ""
+
+#: includes/class-inspector.php:660
+msgid ""
+"Describe each image in its \"Alternative text\" field in the Media Library."
+msgstr ""
+
+#: includes/class-inspector.php:662
+msgid "All images have alternative text"
+msgstr ""
+
+#: includes/class-inspector.php:666
+msgid "Few links to other pages of your website"
+msgstr ""
+
+#: includes/class-inspector.php:666
+msgid "Link to your services, contact page and related articles."
+msgstr ""
+
+#: includes/class-inspector.php:669
+msgid "The page does not say its language"
+msgstr ""
+
+#: includes/class-inspector.php:669
+msgid ""
+"Your theme should add the lang attribute; check Settings > General > Site "
+"language."
+msgstr ""
+
+#: includes/class-inspector.php:674
+msgid "Starts with a clear paragraph"
+msgstr ""
+
+#: includes/class-inspector.php:676 includes/class-metabox.php:82
+msgid "No short, direct answer at the start"
+msgstr ""
+
+#: includes/class-inspector.php:676
+msgid ""
+"Open with 2–3 sentences that answer: what is this, for whom and where. AI "
+"often quotes exactly that paragraph."
+msgstr ""
+
+#. translators: %s: list of schema types.
+#: includes/class-inspector.php:683
+#, php-format
+msgid "Business card for AI found (%s)"
+msgstr ""
+
+#: includes/class-inspector.php:685
+msgid "No business card (structured data) on this page"
+msgstr ""
+
+#: includes/class-inspector.php:685
+msgid ""
+"Fill in the \"Business card\" tab: name, address, opening hours and phone in "
+"the format Google and AI understand."
+msgstr ""
+
+#: includes/class-inspector.php:688
+msgid "Some structured data is broken"
+msgstr ""
+
+#: includes/class-inspector.php:688
+msgid ""
+"A JSON-LD block cannot be read. Check it with Google's Rich Results Test."
+msgstr ""
+
+#: includes/class-inspector.php:697
+msgid "Your phone number is written on the page"
+msgstr ""
+
+#: includes/class-inspector.php:699
+msgid "Your phone is only inside a button, not written as text"
+msgstr ""
+
+#: includes/class-inspector.php:699
+msgid ""
+"Write the number as text too (for example in the footer, or with the "
+"[iacaiv_business_card] shortcode)."
+msgstr ""
+
+#: includes/class-inspector.php:701
+msgid "Your phone number does not appear on the page"
+msgstr ""
+
+#: includes/class-inspector.php:701
+msgid "Show it as text, for example with the [iacaiv_business_card] shortcode."
+msgstr ""
+
+#: includes/class-inspector.php:704
+msgid "There is a call button, but the business card has no phone"
+msgstr ""
+
+#: includes/class-inspector.php:704
+msgid "Add your phone in the \"Business card\" tab so it can be checked."
+msgstr ""
+
+#. translators: %s: city.
+#: includes/class-inspector.php:711
+#, php-format
+msgid "Mentions where you are (%s)"
+msgstr ""
+
+#. translators: %s: city.
+#: includes/class-inspector.php:714
+#, php-format
+msgid "The text does not mention %s"
+msgstr ""
+
+#: includes/class-inspector.php:714
+msgid ""
+"Say where you work in the text: AI recommends local businesses when the "
+"place is clear."
+msgstr ""
+
+#: includes/class-inspector.php:719
+msgid "Answers common questions"
+msgstr ""
+
+#: includes/class-inspector.php:721 includes/class-metabox.php:68
+msgid "No questions and answers"
+msgstr ""
+
+#: includes/class-inspector.php:721
+msgid ""
+"Add a few questions your customers ask, as headings ending in \"?\", each "
+"with a short answer."
+msgstr ""
+
+#: includes/class-inspector.php:725
+msgid "Shows when it was last updated"
+msgstr ""
+
+#: includes/class-inspector.php:727
+msgid "No update date"
+msgstr ""
+
+#: includes/class-inspector.php:727
+msgid ""
+"AI prefers recent information. Most SEO plugins add the date; on pages, "
+"mention \"Updated in…\" when it matters."
+msgstr ""
+
+#. translators: %s: number of words.
+#: includes/class-metabox.php:48
+#, php-format
+msgid "%s words"
+msgstr ""
+
+#. translators: %s: number of words.
+#: includes/class-metabox.php:51
+#, php-format
+msgid "Only %s words"
+msgstr ""
+
+#: includes/class-metabox.php:51
+msgid "Aim for 300 words or more."
+msgstr ""
+
+#: includes/class-metabox.php:56
+msgid "Has subheadings (H2)"
+msgstr ""
+
+#: includes/class-metabox.php:57
+msgid "Split the text into sections."
+msgstr ""
+
+#: includes/class-metabox.php:67
+msgid "Answers questions"
+msgstr ""
+
+#: includes/class-metabox.php:68
+msgid "Add 2–3 headings ending in \"?\" with short answers."
+msgstr ""
+
+#: includes/class-metabox.php:81
+msgid "Clear opening paragraph"
+msgstr ""
+
+#: includes/class-metabox.php:82
+msgid "Open with 2–3 sentences: what, for whom, where."
+msgstr ""
+
+#. translators: %d: number of images.
+#: includes/class-metabox.php:94
+#, php-format
+msgid "%d image without alternative text"
+msgid_plural "%d images without alternative text"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-metabox.php:94
+msgid "Describe them in the image settings."
+msgstr ""
+
+#: includes/class-metabox.php:95
+msgid "Images described"
+msgstr ""
+
+#: includes/class-metabox.php:101
+msgid "Links to other pages"
+msgstr ""
+
+#: includes/class-metabox.php:102
+msgid "Few links to your other pages"
+msgstr ""
+
+#: includes/class-metabox.php:102
+msgid "Link to services or contact."
+msgstr ""
+
+#. translators: %s: date.
+#: includes/class-metabox.php:123
+#, php-format
+msgid "\"How AI sees you\" on %s"
+msgstr ""
+
+#: includes/class-metabox.php:135
+msgid "Checks of the saved content. Save to update."
+msgstr ""
+
+#: includes/class-metabox.php:137
+msgid "How AI sees this page"
+msgstr ""
+
+#: includes/class-metabox.php:139
+msgid "Publish it to see how AI reads it."
+msgstr ""
+
+#: includes/class-questions.php:71
+msgid "I appear"
+msgstr ""
+
+#: includes/class-questions.php:72
+msgid "Others appear"
+msgstr ""
+
+#: includes/class-questions.php:73
+msgid "No businesses named"
+msgstr ""
+
+#. translators: 1: activity (e.g. "electrician"), 2: city.
+#: includes/class-questions.php:94
+#, php-format
+msgid "Which %1$s would you recommend in %2$s?"
+msgstr ""
+
+#. translators: 1: service, 2: area.
+#: includes/class-questions.php:98
+#, php-format
+msgid "Where can I hire %1$s in %2$s?"
+msgstr ""
+
+#. translators: 1: activity, 2: region or area.
+#: includes/class-questions.php:103
+#, php-format
+msgid "Which is the best %1$s in %2$s?"
+msgstr ""
+
+#. translators: 1: business name, 2: city.
+#: includes/class-questions.php:109
+#, php-format
+msgid "What do you know about %1$s in %2$s? Is it recommended?"
+msgstr ""
+
+#. translators: %s: business name.
+#: includes/class-questions.php:111
+#, php-format
+msgid "What do you know about %s? Is it recommended?"
+msgstr ""
+
+#. translators: %s: business name.
+#: includes/class-questions.php:113
+#, php-format
+msgid "What are the opening hours and phone number of %s?"
+msgstr ""
+
+#. translators: 1: service, 2: area.
+#: includes/class-questions.php:117
+#, php-format
+msgid "I need %1$s near %2$s. Who can do it?"
+msgstr ""
+
+#: includes/class-settings.php:32
+msgid "Monday"
+msgstr ""
+
+#: includes/class-settings.php:33
+msgid "Tuesday"
+msgstr ""
+
+#: includes/class-settings.php:34
+msgid "Wednesday"
+msgstr ""
+
+#: includes/class-settings.php:35
+msgid "Thursday"
+msgstr ""
+
+#: includes/class-settings.php:36
+msgid "Friday"
+msgstr ""
+
+#: includes/class-settings.php:37
+msgid "Saturday"
+msgstr ""
+
+#: includes/class-settings.php:38
+msgid "Sunday"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:64
+msgid "All pages"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:65
+msgid "Client report"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:66
+msgid "Crawler visits"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:67
+msgid "Export / import"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:138
+msgid "Check all your pages at once"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:139
+msgid ""
+"Each page is checked one after another, like \"How AI sees you\". Keep this "
+"tab open until it finishes (about 5 seconds per page). The worst pages come "
+"first."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:141
+msgid "Check all"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:142
+msgid "Only pages never checked"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:143
+msgid "Stop"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:149
+#: includes/pro/class-pro__premium_only.php:429
+msgid "Page"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:150
+#: includes/pro/class-pro__premium_only.php:429
+msgid "What to fix first"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:151
+msgid "Checked"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:198
+msgid "How often you appear, month by month"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:208
+msgid "Percentage of answers where you appear."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:210
+msgid "Latest notes"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:235
+msgid "Download all visits (CSV)"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:291
+msgid "\"SEO + GEO\" report for your client"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:292
+msgid ""
+"A clear summary with your brand: score of every page checked, what to fix, "
+"the business card, the AI answers you noted and the visits from AI. It opens "
+"in a new tab: use \"Save as PDF\" in the print window."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:293
+msgid "Create report"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:294
+msgid "Tip: run \"All pages\" first so the report is up to date."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:297
+msgid "Your brand on the report"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:300
+msgid "Agency or company name"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:304
+msgid "If empty and iacloud White Label is installed, its login logo is used."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:306
+msgid "Main colour"
+msgstr ""
+
+#. translators: %s: site name.
+#: includes/pro/class-pro__premium_only.php:369
+#, php-format
+msgid "SEO + GEO report — %s"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:399
+msgid "Save as PDF / Print"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:406
+msgid "Can Google and AI assistants find you?"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:407
+msgid ""
+"SEO + GEO report: how search engines and AI assistants (ChatGPT, Gemini, "
+"Perplexity…) read and recommend this website."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:410
+msgid "Average score (out of 100)"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:411
+msgid "Pages checked"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:412
+msgid "Business card complete"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:413
+msgid "Visitors from AI (30 days)"
+msgstr ""
+
+#. translators: %s: number.
+#: includes/pro/class-pro__premium_only.php:413
+#, php-format
+msgid "previous: %s"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:423
+msgid "Not checked yet."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:427
+msgid "Pages, from worst to best"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:442
+msgid "Open doors to AI"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:444
+msgid "Search engines may index the website."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:444
+msgid "The website asks search engines NOT to index it."
+msgstr ""
+
+#. translators: %s: list of crawlers.
+#: includes/pro/class-pro__premium_only.php:449
+#, php-format
+msgid "Blocked crawlers: %s."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:450
+msgid "No AI crawler is blocked."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:455
+msgid "Business card for Google and AI"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:460
+msgid "Not filled in yet."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:476
+msgid "No answers noted yet."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:485
+msgid "Most visited pages:"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:488
+msgid "No visitors from AI assistants yet."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:491
+msgid ""
+"There is no trick to appear in AI answers: they read the website like a "
+"search engine. Clear text in the page, good SEO, a complete business card "
+"and open doors to their crawlers are what work. AI answers change from day "
+"to day; this report is a snapshot."
+msgstr ""
+
+#. translators: %s: brand.
+#: includes/pro/class-pro__premium_only.php:492
+#, php-format
+msgid "Prepared by %s with iacloud GEO."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:774
+msgid "Real"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:775
+msgid "Fake (pretends to be it)"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:776
+msgid "Cannot tell"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:780
+msgid "Which AI crawlers visit you"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:782
+msgid ""
+"Note visits of AI crawlers, Google and Bing (only a counter per day and page)"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:783
+msgid ""
+"Pages served from a cache (cache plugin, Cloudflare…) may not reach "
+"WordPress, so some visits are not counted. Google and Bing are verified with "
+"their DNS; OpenAI and Perplexity with their official IP lists."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:788
+msgid "Last 30 days"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:790
+msgid "Is it real?"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:790
+msgid "Visits"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:790
+msgid "Last"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:801
+msgid "No crawler visits noted yet."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:805
+msgid "Pages they read most"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:816
+msgid "Official IP lists"
+msgstr ""
+
+#. translators: %s: date.
+#: includes/pro/class-pro__premium_only.php:821
+#, php-format
+msgid "Downloaded on %s."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:822
+msgid ""
+"Not downloaded yet: OpenAI and Perplexity visits show as \"Cannot tell\"."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:824
+msgid ""
+"The button connects to openai.com and perplexity.ai to download their public "
+"lists. Nothing is sent about your website."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:826
+msgid "Download / update the lists"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:866
+msgid "Export"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:867
+msgid ""
+"Business card, questions, crawler switches and report brand, in a file you "
+"can import on another website."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:868
+msgid "Download settings"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:871
+#: includes/pro/class-pro__premium_only.php:877
+msgid "Import"
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:876
+msgid "It replaces the current settings of this website."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:924
+msgid "The file is too big: an iacloud GEO export is only a few KB."
+msgstr ""
+
+#: includes/pro/class-pro__premium_only.php:928
+msgid "This file is not an iacloud GEO export."
+msgstr ""
